@@ -1,0 +1,48 @@
+# === Java ===
+*.class
+*.jar
+*.war
+*.ear
+
+# === IntelliJ IDEA ===
+.idea/
+*.iml
+out/
+
+# === Eclipse ===
+.project
+.classpath
+.settings/
+
+# === NetBeans ===
+nbproject/private/
+build/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# === OS Specific ===
+.DS_Store
+Thumbs.db
+
+# === Logs & Temp ===
+*.log
+*.tmp
+*.swp
+
+# === Gradle / Maven ===
+.gradle/
+target/
+build/
+
+# === Local config ===
+*.env
+*.local
+
+# === VS Code ===
+.vscode/
+
+# === Cache folders ===
+.cache/
+logs/
